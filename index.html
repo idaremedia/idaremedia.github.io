@@ -368,6 +368,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
       <article class="win">
         <div class="win-h"><span class="tc" data-i="w3.h">03 · Writing</span><a href="#writing" data-i="open">Open →</a></div>
         <div class="win-b">
+          <a class="row-link" href="#writing/uefn"><small class="tc" data-i="wr.ru">Research · UEFN workshop</small><b>Opening a game engine for the first time: what a producer learns in one evening of UEFN</b></a>
           <a class="row-link" href="#writing/xsolla"><small class="tc" data-i="wr.rx">Research · Xsolla Connect Madrid</small><b>From fandom to business: how a team of three built an audience it did not buy</b></a>
           <a class="row-link" href="#writing/tardeo"><small class="tc" data-i="wr.research">Research · El Tardeo</small><b>How game launches changed: from the magazine cover to the viral clip</b></a>
           <a class="row-link" href="#writing/hook"><small class="tc">LinkedIn</small><b>The best opening I ever made was ten years old</b></a>
@@ -529,6 +530,36 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   </div>
   <section style="border-top:0;padding-top:24px">
     <div class="wrap">
+
+      <article class="paper" id="writing-uefn">
+        <span class="tc" style="color:var(--gold)" data-i="wr.ru2">Research · Madrid in Game · 3 December 2026</span>
+        <h2>Opening a game engine for the first time: what a producer learns in one evening of UEFN</h2>
+        <p class="meta">A free introduction to Unreal Editor for Fortnite (UEFN) with Emilio Jorge Collazo Sanz, Head of UEFN and AI at 3M Studio, at the Madrid in Game Esports Center. Only two of us came, so the workshop became a private coaching session. Written up from my own notes, with background from Epic Games' public documentation.</p>
+        <div class="two">
+          <div style="display:grid;gap:14px;align-content:start">
+            <h3>What we built, and six things I learned</h3>
+            <ol>
+              <li><b>A level is built from assets.</b> We put together a small parkour section from ready-made pieces, which is the fastest way to see that design starts with placement, not with code.</li>
+              <li><b>Collisions decide whether a jump is fair.</b> If an object looks solid but has no collision, or the reverse, the player feels cheated. Feel is a technical setting before it is a design choice.</li>
+              <li><b>Every round needs a start and an end.</b> Even the smallest game needs a clear spawn point and a clear moment when the round is over. Everything else hangs between those two beats.</li>
+              <li><b>The engine has its own film studio.</b> The highlight for me: UEFN includes Sequencer, where you can animate almost anything, including cameras, and a Cinematic Sequence device that plays those sequences inside the island. Epic suggests it for player onboarding, in-game instructions and cutscenes.</li>
+              <li><b>Devices talk to each other.</b> Most logic is built by linking devices through events (when this happens, do that), so a non-programmer can already make a playable loop in an evening.</li>
+              <li><b>Cinematics have a cost.</b> Epic warns that the Cinematic Sequence device uses a lot of memory, so every cutscene has to earn its place and be playtested.</li>
+            </ol>
+          </div>
+          <div style="display:grid;gap:14px;align-content:start">
+            <h3>What it means for creative production</h3>
+            <ul>
+              <li><b>A trailer tool inside the game.</b> With Sequencer in the editor, the same team can build the island and shoot its promo footage. A producer can plan both from one brief.</li>
+              <li><b>Brief what you have touched.</b> Building one tiny level makes scope real: how long assets take to place, why collisions need testing, why the end of a round matters as much as the start.</li>
+              <li><b>Islands are a business, not a side project.</b> Epic puts 40% of eligible net revenue from the Fortnite Item Shop into an engagement pool paid to island creators, and developers can now also sell items inside their islands.</li>
+              <li><b>Creator islands are nearly half of all play.</b> Epic reported in June 2026 that creator-made islands account for 47% of Fortnite playtime and that UEFN payouts have passed $1 billion since 2023.</li>
+              <li><b>Onboarding is content.</b> A short cutscene that shows the goal of a round does the job a tutorial screen does badly. That is exactly the kind of piece a creative producer should own.</li>
+            </ul>
+          </div>
+        </div>
+        <p class="fine">Session points are from my own notes, not quotes. Background from Epic Games' UEFN documentation (Cinematic Sequence device, Sequencer and Control Rig, Engagement Payout) and Fortnite news on in-island transactions; playtime and payout figures as reported from Epic's State of Unreal at Unreal Fest, June 2026.</p>
+      </article>
 
       <article class="paper" id="writing-xsolla">
         <span class="tc" style="color:var(--gold)" data-i="wr.rx2">Research · Xsolla Connect Madrid · 1 December 2026</span>
@@ -820,6 +851,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         <div style="margin-top:36px">
           <span class="tc" data-i="ev.kick">Out in the Madrid games scene</span>
           <div class="events">
+            <div class="event"><span class="tc">3 Dec 2026</span><div><b>Introduction to UEFN · Madrid in Game</b><br><span style="color:var(--soft)" data-i="ev.6">Workshop on Unreal Editor for Fortnite with Emilio Jorge Collazo Sanz (3M Studio). My first time in a game engine. <a href="#writing/uefn">Read my research</a></span></div></div>
             <div class="event"><span class="tc">1 Dec 2026</span><div><b>Xsolla Connect Madrid</b><br><span style="color:var(--soft)" data-i="ev.5">The first Xsolla Connect in Madrid, with Madrid in Game: monetizing an indie game without losing its soul. <a href="#writing/xsolla">Read my research</a></span></div></div>
             <div class="event"><span class="tc">25 Nov 2026</span><div><b>El Tardeo by Madrid in Game</b><br><span style="color:var(--soft)" data-i="ev.1">Talk on the launches that changed the industry. <a href="#writing/tardeo">Read my research</a></span></div></div>
             <div class="event"><span class="tc">4 Nov 2026</span><div><b>Tech Show Madrid · Technology for Marketing</b><br><span style="color:var(--soft)" data-i="ev.2">IFEMA Madrid, professional visitor. Conversations with JetBrains, Garaje de ideas (Groupe EDG), El Corte Inglés and Cegid.</span></div></div>
@@ -908,7 +940,7 @@ const T={es:{
 "cs1.t":"Una serie de comedia en una semana de 20 horas","cs1.s":"Brief → propuesta → 4 episodios + 2 especiales → meme de la comunidad",
 "cs2.t":"El gancho de un tráiler de hace diez años","cs2.s":"Archivo → récord de engagement del canal",
 "cs3.t":"Un canal de TikTok desde cero","cs4.t":"Una tienda familiar de joyería en Etsy","cs4.s":"Investigación de palabras clave → 13 anuncios → reels para Instagram","cs3.s":"Primer vídeo → ritmo → el vídeo de Train Fest",
-"wr.rx":"Investigación · Xsolla Connect Madrid","wr.rx2":"Investigación · Xsolla Connect Madrid · 1 de diciembre de 2026","wr.research":"Investigación · El Tardeo",
+"wr.ru":"Investigación · Taller de UEFN","wr.ru2":"Investigación · Madrid in Game · 3 de diciembre de 2026","wr.rx":"Investigación · Xsolla Connect Madrid","wr.rx2":"Investigación · Xsolla Connect Madrid · 1 de diciembre de 2026","wr.research":"Investigación · El Tardeo",
 "w.kick":"01 · Trabajos · 25 vídeos","w.h2":"Tráilers de rebajas y vídeos de contenido",
 "w.p":"Publicados en los canales de Paradox en YouTube Shorts, TikTok e Instagram Reels. Abre cualquier vídeo para verlo a pantalla completa y desliza o usa las flechas para pasar al siguiente.",
 "w.all":"Todos","w.sale":"Tráilers de rebajas","w.content":"Vídeos de contenido","w.reel":"Ver como reel",
@@ -966,7 +998,7 @@ const T={es:{
 "a.p2":"Antes de Paradox fui Subdirector y Director en funciones en Estrella Clima Profesional, donde negocié con proveedores como Daikin, Mitsubishi y Samsung y creé la web y los sistemas de captación que aumentaron los leads un 75%. En paralelo llevé campañas para cinco empresas en Suiza, España y Alemania en SwissExistent.",
 "a.p3":"Juego a los títulos de Paradox desde Crusader Kings II, y la parte del trabajo que más me gusta tiene nombre: tener una idea, definir su visión, elegir lo visual y la música, planificar las escenas y darle vida desde cero. Eso es producción creativa, y es el puesto que busco ahora.",
 "ev.kick":"En la escena de videojuegos de Madrid",
-"ev.5":"El primer Xsolla Connect en Madrid, con Madrid in Game: monetizar un juego indie sin perder su alma. <a href=\"#writing/xsolla\">Leer mi investigación</a>","ev.1":"Charla sobre los lanzamientos que cambiaron la industria. <a href=\"#writing/tardeo\">Leer mi investigación</a>",
+"ev.6":"Taller de Unreal Editor for Fortnite con Emilio Jorge Collazo Sanz (3M Studio). Mi primera vez en un motor de juego. <a href=\"#writing/uefn\">Leer mi investigación</a>","ev.5":"El primer Xsolla Connect en Madrid, con Madrid in Game: monetizar un juego indie sin perder su alma. <a href=\"#writing/xsolla\">Leer mi investigación</a>","ev.1":"Charla sobre los lanzamientos que cambiaron la industria. <a href=\"#writing/tardeo\">Leer mi investigación</a>",
 "ev.2":"IFEMA Madrid, visitante profesional. Conversaciones con JetBrains, Garaje de ideas (Groupe EDG), El Corte Inglés y Cegid.",
 "ev.4":"Mi primer El Tardeo, con Aeternum Game Studios y Póntica. Unos días después compré Aeterna Noctis y Summum Aeterna en las rebajas de otoño.",
 "ev.3":"Jurado. Cinco horas, juegos de navegador, herramientas de IA. <a href=\"#writing/jam\">Lo que vi</a>",
@@ -979,7 +1011,7 @@ const T={es:{
 "foot":"Todos los vídeos los hice yo para juegos de Paradox Interactive. Los títulos pertenecen a sus propietarios.",
 "pl.close":"Cerrar","pl.yt":"Abrir en YouTube"
 }};
-const HTMLKEYS=new Set(["ev.1","ev.3","ev.5"]);
+const HTMLKEYS=new Set(["ev.1","ev.3","ev.5","ev.6"]);
 const typeName={en:{sale:"Sale trailer",content:"Content video"},es:{sale:"Tráiler de rebajas",content:"Vídeo de contenido"}};
 const L={copied:{en:"Copied",es:"Copiado"},sel:{en:"Selected",es:"Seleccionado"},copy:{en:"Copy",es:"Copiar"},vids:{en:["video","videos"],es:["vídeo","vídeos"]}};
 let lang="en", filter="all", list=[], cur=0, view="home";
